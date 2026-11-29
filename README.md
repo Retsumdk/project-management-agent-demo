@@ -28,3 +28,7 @@ Every screen runs against fixture data held in the bundle. The demo makes no net
 ## Deployment
 
 Published by the build pipeline of the private source repository: `vite build` → the `dist/` output is pushed to this repository's `main`, and GitHub Pages serves it from the branch root. `.nojekyll` keeps Pages from filtering files that start with an underscore.
+
+## License
+
+[MIT](LICENSE) © Retsumdk
